@@ -1,6 +1,6 @@
 const Payment = () => {
     const payNow = async () => {
-        const res = await fetch("http://localhost:5000/create-order", {
+        const res = await fetch("https://payment-2-lnr9.onrender.com/create-order", {
             method: "POST",
         });
 
